@@ -1,5 +1,3 @@
-[Home](/) | [Facilitation](/facilitation.html) | [Consulting](/consulting.html) | [Mountains and nature](/mountains.html) | [About](/about.html)
-
 # Mountains and nature
 
 The mountains are where I think best, and where teams often open up.
@@ -20,7 +18,3 @@ Climbing and mountain days for teams are offered through Alpenverein Wien, with 
 - **India:** three months of travel and study in India (2025-26) to deepen my mindfulness practice.
 
 Time outdoors slows a group down. It helps people notice how they work together, which is why I pair mountain days with reflection sessions inspired by the Work That Reconnects.
-
-## Work with me
-
-Email: beatrice.m.ferrari@gmail.com | [LinkedIn](https://www.linkedin.com/in/beatrice-ferrari-a89108363/)
