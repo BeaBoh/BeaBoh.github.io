@@ -6,7 +6,7 @@ I am Beatrice, a physicist who became fascinated by how people work together.
 
 I started my PhD in an empty lab, as the first member of a new research group. I built the laser setup, trained the newcomers and created the systems that let the group keep running. I learned that I am good at creating groups: wherever I go, I build cohesion, purpose and a sense of belonging.
 
-That led me to facilitation, to the mountains, and to Alpenverein Wien, where I founded a weekly climbing training group. Today I bring all of it to teams: clear thinking, careful process and a calm head.
+That led me to facilitation. Nature is a separate thread, and it has always been there: I have loved it since I was a child. It ties everything together, because it is where I can try the same route a hundred times, or simply walk and rest. At Alpenverein Wien, I founded a weekly climbing training group. Today I bring all of it to teams: clear thinking, careful process and a calm head.
 
 ## Beyond work
 
