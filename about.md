@@ -1,5 +1,3 @@
-[Home](/) | [Facilitation](/facilitation.html) | [Consulting](/consulting.html) | [Mountains and nature](/mountains.html) | [About](/about.html)
-
 # About
 
 I am Beatrice, a physicist who became fascinated by how people work together.
@@ -15,7 +13,3 @@ Today I help teams and organisations collaborate, decide and communicate better.
 I volunteer at Alpenverein Wien, where I run Happily Pumped, a weekly climbing training group. From 2014 to 2019 I qualified every year for the Italian Athletics Championship as a pole-vaulter. In high school summers I was a sailing instructor for children, and later I skippered a sailing boat in the Mediterranean. I performed in theatre for ten years, and I have travelled independently in Europe, Mexico, Argentina and India.
 
 I live in Vienna and work in English, Italian and Spanish.
-
-## Contact
-
-Email: beatrice.m.ferrari@gmail.com | [LinkedIn](https://www.linkedin.com/in/beatrice-ferrari-a89108363/)
