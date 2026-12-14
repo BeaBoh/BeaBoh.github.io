@@ -8,6 +8,10 @@ I started my PhD in an empty lab, as the first member of a new research group. I
 
 That led me to facilitation, to the mountains, and to Alpenverein Wien, where I founded a weekly climbing training group. Today I bring all of it to teams: clear thinking, careful process and a calm head.
 
+## Beyond work
+
+From 2014 to 2019 I qualified every year for the Italian Athletics Championship as a pole-vaulter. In high school summers I was a sailing instructor for children, and later I skippered a sailing boat in the Mediterranean. I performed in theatre for ten years, and I have travelled independently in Europe, Mexico, Argentina and India.
+
 I live in Vienna and work in English, Italian and Spanish.
 
 ## Contact
