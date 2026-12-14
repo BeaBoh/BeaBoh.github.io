@@ -4,7 +4,7 @@
 
 The mountains are where I think best, and where teams often open up.
 
-## What I do
+## Outdoor leadership
 
 - **Happily Pumped:** I founded and lead a weekly climbing training group at Alpenverein Wien (Kraxlerei gym, Wednesday evenings), for climbers at an advanced level.
 - **Volunteer role:** I am an active volunteer functionary (Funktionärin) at Alpenverein Wien.
@@ -14,11 +14,10 @@ The mountains are where I think best, and where teams often open up.
 
 Climbing and mountain days for teams are offered through Alpenverein Wien, with certified guides and instructors. I design the programme and the reflection sessions, and Alpenverein handles the technical climbing side.
 
-## Awareness and connection with nature
+## Awareness
 
 - **Training:** several courses in cognitive-based stress reduction at Mindful Life Skills, Vienna.
 - **India:** three months of travel and study in India (2025-26) to deepen my mindfulness practice.
-- **Sailing:** sailing instructor for children during high school summers, and skipper of a sailing boat in the Mediterranean.
 
 Time outdoors slows a group down. It helps people notice how they work together, which is why I pair mountain days with reflection sessions inspired by the Work That Reconnects.
 
