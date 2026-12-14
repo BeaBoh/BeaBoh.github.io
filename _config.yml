@@ -1,0 +1,9 @@
+title: Beatrice Ferrari
+lang: en
+exclude:
+  - README.md
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
