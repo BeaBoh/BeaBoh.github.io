@@ -8,6 +8,8 @@ The mountains are where I think best, and where teams often open up.
 - **Volunteer role:** I am an active volunteer functionary (Funktionärin) at Alpenverein Wien.
 - **Multipitch and outdoor climbing:** regular climbing trips in Austria, for example in the Wachau.
 
+![Beatrice climbing a multipitch route in the Blue Mountains, Australia](/climbing.jpg){: width="320"}
+
 ## Team days in the mountains
 
 Climbing and mountain days for teams are offered through Alpenverein Wien, with certified guides and instructors. I design the programme and the reflection sessions, and Alpenverein handles the technical climbing side.
