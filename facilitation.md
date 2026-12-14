@@ -8,6 +8,8 @@ I design and lead workshops that help groups listen better, understand resistanc
 - **Research team workshop, November 2026:** designed and led a 12-person brainstorming workshop on crystal growth for a university research team.
 - **Liberating Structures:** co-facilitated a workshop on a card deck of Liberating Structures, a toolkit for group work.
 
+![Whiteboard from the research team workshop: the opening question, an idea-rating exercise and the plan for the next steps](/whiteboard.jpg){: width="480"}
+
 ## What I am training in
 
 - **HumanFactor:** an approach from a European project on why evidence alone rarely changes decisions.
