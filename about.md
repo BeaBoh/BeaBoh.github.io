@@ -2,6 +2,8 @@
 
 I am Beatrice, a physicist who became fascinated by how people work together.
 
+![Beatrice playing a ukulele in front of a tent in the mountains](/beatrice.jpg){: width="320"}
+
 I started my PhD in an empty lab, as the first member of a new research group. I set up the laser system, onboarded newcomers and built the knowledge systems that kept the group running. I learned that I am good at building teams: wherever I go, I create cohesion, purpose and a sense of belonging. That led me to facilitation.
 
 I am also a nature lover, and I have been since I was a child. I enjoy nature as a challenge, or in quiet contemplation.
