@@ -8,8 +8,12 @@ I turn complex technical problems into clear plans, and I keep multi-partner pro
 - Extracted actionable insights from complex experimental data in uncertain contexts (Python, COMSOL modelling).
 - Designed, built and aligned an ultrafast laser system (optics).
 
+![Assembling an optical table next to the electron microscope in the lab](/lab.jpg){: width="320"}
+
 ## European project management
 
 - Coordinated deliverables, reporting and partner communication for the Horizon 2020 project SMART-electron.
 - Coordinated a multi-partner publication across teams in four countries, reconciling differing stakeholder feedback into one approved document.
 - Built a knowledge management system so new team members could take over easily.
+
+![Presenting a poster on ultrafast electron microscopy at a conference](/poster.jpg){: width="420"}
