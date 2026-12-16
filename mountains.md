@@ -17,3 +17,5 @@ The mountains are where I think best and where relationships begin and strengthe
 ## Team days in the mountains
 
 Retreats in the mountains for teams are offered through Alpenverein Wien. They can have sessions of mindfulness and team building.
+
+![A group of friends and colleagues on a snowy mountain summit](/groupmountains.jpg){: width="560"}
