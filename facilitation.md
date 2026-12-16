@@ -1,6 +1,8 @@
 # Facilitation and workshops
 
 I design and lead workshops that help groups listen better, understand resistance and make decisions together.
+!(/Miticoro-HumanFactor.jpg){: width="480"}
+
 
 ## What I have done
 
